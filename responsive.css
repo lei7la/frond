@@ -1,0 +1,25 @@
+@media screen and (max-width: 750px) {
+  .boxes .login-left {
+    display: none;
+  }
+  .boxes .login-right {
+    width: 100%;
+}
+.boxes {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px;
+  gap: 20px;
+}
+.right-image img {
+  width: 30%;
+  margin-bottom: 100px;
+  margin-top: 60px;
+}
+.right-image img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+}
